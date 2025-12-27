@@ -55,7 +55,7 @@ function ClientBooking() {
                 disabled= {bookings[selectedDate]?.includes(slot)}
                 className={`p-2 rounded-lg text-lg 
                     ${bookings[selectedDate]?.includes(slot) ? "bg-gray-400" : "bg-green-500"} 
-                    ${selectedTime === slot ? "bg-green-700 text-white font-semibold -translate-y-1 transition-transform" : "bg-green-500"} `}
+                    ${selectedTime === slot ? "bg-green-700 text-white font-semibold -translate-y-1 transition-transform" : ""} `}
                 onClick={handleSelect}
                 >{slot}</button>
             ))}

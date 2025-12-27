@@ -36,10 +36,11 @@ function Navbar() {
                     }
                 >{link.name}</NavLink>
                 ))}
-                <button onClick={() => user ? dispatch(logout()) : dispatch(login())}
-                    className='text-xs bg-slate-800 text-white px-3 py-1 rounded uppercase font-bold tracking-wider'>
-                        {user ? "Logout Guest" : "Login as Doctor"}
-                    </button>
+                <button
+                onClick={() => user ? dispatch(logout()) : dispatch(login())}
+                className='text-xs bg-slate-800 text-white px-3 py-1 rounded uppercase font-bold tracking-wider'>
+                    {user ? "Logout Guest" : "Login as Doctor"}
+                </button>
         </div>
     </div>
     </>

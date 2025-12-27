@@ -57,7 +57,7 @@ function AdminDashboard() {
             <div className='flex flex-col'>
                 <label>Duration (mins)</label>
                 <input 
-                type="text"
+                type="number"
                 name='duration'
                 value={formData.duration}
                 className='border p-2 rounded w-24'

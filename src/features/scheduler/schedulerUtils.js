@@ -11,7 +11,7 @@ export const generateTimeSlots = (start, end, duration) => {
 
     while (isBefore(current, endTime)){
         slots.push(format(current, "HH:mm"))
-        current = addMinutes(current, 30)
+        current = addMinutes(current, duration)
     }
     return slots
 }
